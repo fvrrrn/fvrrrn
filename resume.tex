@@ -1,0 +1,168 @@
+\documentclass{resume}
+
+\usepackage[left=0.50in,top=0.25in,right=0.50in,bottom=0.6in]{geometry}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{graphicx}
+\usepackage{fontspec}
+\setmainfont{CMU Serif}
+
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\DeclareRobustCommand{\scaledfaExternalLink}
+{\raisebox{0.1\height}{\scalebox{0.7}{\faExternalLink*}}}
+
+\renewcommand{\printname}{}
+\newsavebox{\resumeheader}
+
+\begin{document}
+\setlength{\parskip}{4pt}
+
+\begingroup
+\setlength{\parfillskip}{0pt}
+\begin{lrbox}{\resumeheader}
+  \begin{minipage}[t]{0.73\textwidth}
+    \vspace{0pt}
+    \raggedright
+    {\Large\bfseries Борис Чернышов}\par
+    \smallskip
+    {\large Machine Learning Engineer}\par
+    \smallskip
+    {\small
+      \href{mailto:boris.chernystrand@gmail.com}
+      {\faEnvelope\ boris.chernystrand@gmail.com}\quad
+      \href{https://github.com/fvrrrn}{\faGithub\ fvrrrn}\quad
+      \href{https://t.me/fvrrrn}{\faTelegram\ fvrrrn}\quad
+      \mbox{\faMapMarker*\ Москва}\par
+    }
+    \smallskip
+    \textbf{О СЕБЕ}\par
+    Хочу решать задачи по обучению моделей, подготовке данных,
+    построению пайплайнов и проверке гипотез, используя теоретические
+    университетские знания математики и практические коммерческие
+    навыки программирования.
+  \end{minipage}
+\end{lrbox}
+\noindent
+\usebox{\resumeheader}\hfill
+\begin{minipage}[t]{0.23\textwidth}
+  \vspace{0pt}
+  \raggedleft
+  \includegraphics[width=\linewidth,
+    height=\dimexpr\ht\resumeheader+\dp\resumeheader\relax,
+  keepaspectratio]
+  {image_2026-12-02_10-46-05.png}
+\end{minipage}
+\par
+\endgroup
+
+\begin{rSection}{Образование}
+
+  \textbf{\href{https://uni-dubna.ru}{Государственный университет `Дубна`
+  \scaledfaExternalLink}}
+  \hfill{} Сентябрь 2017 -- Май 2021 \\
+  \textit{Бакалавр} Программная инженерия
+  \hfill{} \textbf{}
+  Диплом с отличием
+
+  \begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} p{0.7\textwidth} }
+    Избранные дисциплины & Теория алгоритмов и формальных языков,
+    Математическая логика, Исчисление предикатов \\
+  \end{tabular}
+
+  \textbf{\href{https://centraluniversity.ru}{Центральный университет
+  \scaledfaExternalLink}} \hfill{} Сентябрь
+  2026 -- Май 2028 \\
+  \textit{Магистр} Научный трек машинного обучения
+  \hfill{} \textbf{}
+
+  \begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} p{0.7\textwidth} }
+    Изучаемые дисциплины & Deep Learning,
+    Основы байесовского вывода, ML System Design, Робастная
+    оптимизация, Робастная статистика \\
+  \end{tabular}
+\end{rSection}
+
+\begin{rSection}{Проекты}
+
+  \begin{rSubsection}{\href{https://github.com/fvrrrn/vlm-minigrid-grpo}
+    {VLM Navigation: SFT + GRPO \scaledfaExternalLink}}{Февраль 2026}{}{}
+    \raggedright
+  \item{} Обучил VLM-агента навигации в симуляторе MiniGrid по изображению
+    и текстовой инструкции с помощью SFT и GRPO. В эксперименте
+    успешность выполнения заданий выросла с 73\% до 88\%
+    при вероятностном выборе действий
+  \end{rSubsection}
+
+  \begin{rSubsection}{\parbox[t]{0.65\linewidth}{\raggedright\href{https://github.com/fvrrrn/gcnn}
+        {Group Equivariant Convolutional Neural Networks
+    \scaledfaExternalLink}}}{Октябрь 2026 -- н.\,в.}{}{}
+    \raggedright
+  \item{} Исследую устойчивость распознавания метастазов к поворотам
+    изображений с помощью групповых методов. Реализовал baseline
+    с инвариантностью к дискретным поворотам для дальнейших
+    экспериментов с группами Ли
+  \end{rSubsection}
+
+\end{rSection}
+
+\begin{rSection}{Опыт}
+
+  \begin{rSubsection}{Junior AI Engineer}{Январь 2026 -- Июль
+    2026}{\href{https://sber.ru}{Сбер \scaledfaExternalLink}}{}
+  \item{} Для запуска ИИ-агента в промышленной среде перенёс проект
+    на SBER Agent Execution Framework и вывел агента в продакшн
+  \item{} Для проверки качества ответов ИИ-агента внедрил MLflow,
+    добавив возможность тестирования ответов после изменений
+  \item{} Чтобы сократить ожидание ответа агента, проанализировал логи
+    и оптимизировал запросы, снизив время ответа с 2 до 1 секунды
+  \end{rSubsection}
+
+  \begin{rSubsection}{Senior Frontend Developer}{Ноябрь 2023 --
+    Апрель 2025}{\href{https://cyberbird.tech}{Кибертех
+    \scaledfaExternalLink}}{}
+  \item{} Для сокращения критических ошибок во время работы приложения
+    внедрил строгую типизацию и функциональную обработку ошибок
+    с библиотекой Effect, снизив их количество в 1,5 раза
+  \item{} Для сокращения дублирования кода выделил общие компоненты
+    интерфейса для переиспользования на разных экранах и обновления в
+    одном месте
+  \end{rSubsection}
+
+  \begin{rSubsection}{Middle Frontend Developer}{Январь 2022 --
+    Сентябрь 2023}{\href{https://termius.com}{Termius \scaledfaExternalLink}}{}
+  \item{} Чтобы упростить составление команд в терминале, внедрил
+    их генерацию с помощью LLM. После запуска функции количество
+    платных подписок выросло на 15\%
+  \item{} Устранил зависания при прокрутке больших списков, внедрив
+    виртуализацию и сократив количество одновременно отрисовываемых элементов
+  \end{rSubsection}
+
+  \begin{rSubsection}{Junior Full-stack Developer}{Сентябрь 2019 --
+    Декабрь 2021}{\href{https://uni-dubna.ru}{Государственный
+    университет 'Дубна' \scaledfaExternalLink}}{}
+  \item{} Для дистанционной подачи заявлений спроектировал и реализовал
+    портал абитуриента, позволив подавать заявления онлайн
+  \item{} Реализовал проверку полей формы до отправки заявления,
+    чтобы абитуриенты исправляли некорректные данные перед подачей
+  \end{rSubsection}
+
+\end{rSection}
+
+\begin{rSection}{Навыки}
+  \texttt{Python} \, \texttt{PyTorch} \, \texttt{Transformers} \,
+  \texttt{scikit-learn} \, \texttt{NumPy} \,
+  \texttt{SciPy} \,
+  \texttt{English-C1} \,
+  \texttt{tokenizers} \,
+  \texttt{TensorBoard} \,
+  \texttt{Optuna} \,
+  \texttt{pandas} \,
+  \texttt{CUDA} \, \texttt{MLflow} \,
+  \texttt{Docker} \,
+  \texttt{Jupyter} \, \texttt{Linux} \,
+  \texttt{Git}
+
+\end{rSection}
+
+\end{document}
