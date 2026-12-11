@@ -37,10 +37,9 @@
     }
     \smallskip
     \textbf{О СЕБЕ}\par
-    Хочу решать задачи по обучению моделей, подготовке данных,
-    построению пайплайнов и проверке гипотез, используя теоретические
-    университетские знания математики и практические коммерческие
-    навыки программирования.
+    Инженер-программист с математическим образованием, 5 лет
+    программирую на Python, есть опыт обучения LLM. Обучаюсь по
+    программе "Машинное обучение" в Центральном университете.
   \end{minipage}
 \end{lrbox}
 \noindent
@@ -58,6 +57,18 @@
 
 \begin{rSection}{Образование}
 
+  \textbf{\href{https://centraluniversity.ru}{Центральный университет
+  \scaledfaExternalLink}} \hfill{} Сентябрь
+  2026 -- Май 2028 \\
+  \textit{Магистр} Научный трек машинного обучения
+  \hfill{} \textbf{}
+
+  \begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} p{0.7\textwidth} }
+    Изучаемые дисциплины & Deep Learning,
+    Основы байесовского вывода, ML System Design, Робастная
+    оптимизация, Робастная статистика \\
+  \end{tabular}
+
   \textbf{\href{https://uni-dubna.ru}{Государственный университет `Дубна`
   \scaledfaExternalLink}}
   \hfill{} Сентябрь 2017 -- Май 2021 \\
@@ -70,81 +81,67 @@
     Математическая логика, Исчисление предикатов \\
   \end{tabular}
 
-  \textbf{\href{https://centraluniversity.ru}{Центральный университет
-  \scaledfaExternalLink}} \hfill{} Сентябрь
-  2026 -- Май 2028 \\
-  \textit{Магистр} Научный трек машинного обучения
-  \hfill{} \textbf{}
-
-  \begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} p{0.7\textwidth} }
-    Изучаемые дисциплины & Deep Learning,
-    Основы байесовского вывода, ML System Design, Робастная
-    оптимизация, Робастная статистика \\
-  \end{tabular}
 \end{rSection}
 
 \begin{rSection}{Проекты}
 
   \begin{rSubsection}{\href{https://github.com/fvrrrn/vlm-minigrid-grpo}
-    {VLM Navigation: SFT + GRPO \scaledfaExternalLink}}{Февраль 2026}{}{}
+    {SFT и GRPO в навигационном VLM  \scaledfaExternalLink}}{Февраль 2026}{}{}
     \raggedright
-  \item{} Обучил VLM-агента навигации в симуляторе MiniGrid по изображению
-    и текстовой инструкции с помощью SFT и GRPO. В эксперименте
-    успешность выполнения заданий выросла с 73\% до 88\%
-    при вероятностном выборе действий
+  \item{} Обучил модель nanoVLM-222M методом SFT на 1458
+    шагах из 400 эпизодов MiniGrid 5$\times$5, затем применил GRPO на картах
+    6$\times$6, после чего success rate вырос с 73,3\% до 88,3\% на
+    60 запусках
   \end{rSubsection}
 
-  \begin{rSubsection}{\parbox[t]{0.65\linewidth}{\raggedright\href{https://github.com/fvrrrn/gcnn}
-        {Group Equivariant Convolutional Neural Networks
+  \begin{rSubsection}{\parbox[t]{0.65\linewidth}{\raggedright\href{https://github.com/fvrrrn/escnn-lc/}
+        {Equivariant Steerable CNN with learnable cutoff
     \scaledfaExternalLink}}}{Октябрь 2026 -- н.\,в.}{}{}
     \raggedright
-  \item{} Исследую устойчивость распознавания метастазов к поворотам
-    изображений с помощью групповых методов. Реализовал baseline
-    с инвариантностью к дискретным поворотам для дальнейших
-    экспериментов с группами Ли
+  \item{} При дообучении сети заморозил веса и обучил только шесть
+    параметров cutoff на MNIST, улучшение accuracy был тем же, но
+    использование памяти и вычислительной мощностью снизилось на 15\%
   \end{rSubsection}
 
 \end{rSection}
 
 \begin{rSection}{Опыт}
 
-  \begin{rSubsection}{Junior AI Engineer}{Январь 2026 -- Июль
+  \begin{rSubsection}{Intern NLP Engineer}{Январь 2026 -- Июль
     2026}{\href{https://sber.ru}{Сбер \scaledfaExternalLink}}{}
-  \item{} Для запуска ИИ-агента в промышленной среде перенёс проект
-    на SBER Agent Execution Framework и вывел агента в продакшн
-  \item{} Для проверки качества ответов ИИ-агента внедрил MLflow,
-    добавив возможность тестирования ответов после изменений
-  \item{} Чтобы сократить ожидание ответа агента, проанализировал логи
-    и оптимизировал запросы, снизив время ответа с 2 до 1 секунды
+  \item{} Обучил модель BERT классифицировать проводки по категориям с F1 0,89
+  \item{} Ускорил поиск проводок после внедрения графового индекса HNSW
+  \item{} Сократил максимальную длину входа BERT под короткие
+    описания проводок, уменьшив время обработки без потери качества
+    классификации
   \end{rSubsection}
 
-  \begin{rSubsection}{Senior Frontend Developer}{Ноябрь 2023 --
+  \begin{rSubsection}{Senior Backend Developer}{Ноябрь 2023 --
     Апрель 2025}{\href{https://cyberbird.tech}{Кибертех
     \scaledfaExternalLink}}{}
-  \item{} Для сокращения критических ошибок во время работы приложения
-    внедрил строгую типизацию и функциональную обработку ошибок
-    с библиотекой Effect, снизив их количество в 1,5 раза
-  \item{} Для сокращения дублирования кода выделил общие компоненты
-    интерфейса для переиспользования на разных экранах и обновления в
-    одном месте
+  \item{} Разработал сервис асинхронной обработки акционных
+    предложений, который обрабатывал базу
+    клиентов и отправлял
+    индивидуальные предложения
+  \item{} Ускорил обработку клиентского портфеля
+    за счет реализации параллельного конвейера
+    генерации документов
   \end{rSubsection}
 
-  \begin{rSubsection}{Middle Frontend Developer}{Январь 2022 --
+  \begin{rSubsection}{Middle Backend Developer}{Январь 2022 --
     Сентябрь 2023}{\href{https://termius.com}{Termius \scaledfaExternalLink}}{}
-  \item{} Чтобы упростить составление команд в терминале, внедрил
-    их генерацию с помощью LLM. После запуска функции количество
-    платных подписок выросло на 15\%
-  \item{} Устранил зависания при прокрутке больших списков, внедрив
-    виртуализацию и сократив количество одновременно отрисовываемых элементов
+  \item{} Реализовал совместный доступ к хостам с ролями и правами
+    для участников команды
+  \item{} Добавил перевод текстовых запросов на естественном языке в
+    команды терминала
   \end{rSubsection}
 
-  \begin{rSubsection}{Junior Full-stack Developer}{Сентябрь 2019 --
+  \begin{rSubsection}{Junior Backend Developer}{Сентябрь 2019 --
     Декабрь 2021}{\href{https://uni-dubna.ru}{Государственный
     университет 'Дубна' \scaledfaExternalLink}}{}
-  \item{} Для дистанционной подачи заявлений спроектировал и реализовал
-    портал абитуриента, позволив подавать заявления онлайн
-  \item{} Реализовал проверку полей формы до отправки заявления,
-    чтобы абитуриенты исправляли некорректные данные перед подачей
+  \item{} Разработал портал абитуриента, позволив подавать заявления онлайн
+  \item{} Реализовал систему кэширования ответов, что ускорило отклик
+    и снизило нагрузку на сервер
   \end{rSubsection}
 
 \end{rSection}
@@ -153,6 +150,8 @@
   \texttt{Python} \, \texttt{PyTorch} \, \texttt{Transformers} \,
   \texttt{scikit-learn} \, \texttt{NumPy} \,
   \texttt{SciPy} \,
+  \texttt{FastAPI} \,
+  \texttt{SQL} \,
   \texttt{English-C1} \,
   \texttt{tokenizers} \,
   \texttt{TensorBoard} \,

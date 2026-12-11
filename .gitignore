@@ -1,0 +1,22 @@
+# LaTeX build artifacts (resume.pdf is published via README.md)
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# Editor and Nix outputs
+/build/
+/.direnv/
+/result
+/result-*
+
+# Personal documents, not part of the resume
+/assets/*transcript.pdf
